@@ -325,7 +325,7 @@ ABOUT SECTION
 
 .about-row reverse{
 
-    flex-direction:row-reverse;
+    flex-direction: row-reverse;
 
 }
 
@@ -442,7 +442,7 @@ MISSION VISION
 
 }
 
-.card{
+.mission-card{
 
     background:#f8f9fb;
     padding:45px;
@@ -452,13 +452,13 @@ MISSION VISION
 
 }
 
-.card:hover{
+.mission-card:hover{
 
     transform:translateY(-10px);
 
 }
 
-.card h3{
+.mission-card h3{
 
     font-size:32px;
     color:#1f2937;
@@ -476,7 +476,7 @@ MISSION VISION
 
 }
 
-.card p{
+.mission-card p{
 
     color:#555;
     line-height:1.8;
@@ -495,15 +495,15 @@ MISSION VISION
         gap:30px;
     }
 
-    .card{
+    .mission-card{
         padding:35px;
     }
 
-    .card h3{
+    .mission-card h3{
         font-size:28px;
     }
 
-    .card p{
+    .mission-card p{
         font-size:16px;
         line-height:1.8;
     }
@@ -518,12 +518,12 @@ MISSION VISION
         gap:20px;
     }
 
-    .card{
+    .mission-card{
         padding:25px 20px;
         border-radius:15px;
     }
 
-    .card h3{
+    .mission-card h3{
         font-size:24px;
         text-align:center;
     }
@@ -532,7 +532,7 @@ MISSION VISION
         margin:15px auto 20px;
     }
 
-    .card p{
+    .mission-card p{
         font-size:15px;
         line-height:1.7;
         text-align:justify;
@@ -547,15 +547,15 @@ MISSION VISION
         gap:15px;
     }
 
-    .card{
+    .mission-card{
         padding:20px 15px;
     }
 
-    .card h3{
+    .mission-card h3{
         font-size:22px;
     }
 
-    .card p{
+    .mission-card p{
         font-size:14px;
         line-height:1.6;
     }
@@ -565,6 +565,27 @@ MISSION VISION
         height:3px;
     }
 
+}
+
+@media (max-width: 768px) {
+
+    .mission-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .mission-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .mission-card h3,
+    .mission-card p {
+        white-space: normal;
+        word-break: normal;
+        overflow-wrap: break-word;
+    }
 }
 
 /*==========================
