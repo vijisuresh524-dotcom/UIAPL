@@ -483,7 +483,89 @@ MISSION VISION
     font-size:17px;
 
 }
+/*==========================
+   MISSION & VISION RESPONSIVE
+===========================*/
 
+/* Laptop */
+@media (max-width: 992px){
+
+    .mission-wrapper{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+
+    .card{
+        padding:35px;
+    }
+
+    .card h3{
+        font-size:28px;
+    }
+
+    .card p{
+        font-size:16px;
+        line-height:1.8;
+    }
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+    .mission-wrapper{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .card{
+        padding:25px 20px;
+        border-radius:15px;
+    }
+
+    .card h3{
+        font-size:24px;
+        text-align:center;
+    }
+
+    .line{
+        margin:15px auto 20px;
+    }
+
+    .card p{
+        font-size:15px;
+        line-height:1.7;
+        text-align:justify;
+    }
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+
+    .mission-wrapper{
+        gap:15px;
+    }
+
+    .card{
+        padding:20px 15px;
+    }
+
+    .card h3{
+        font-size:22px;
+    }
+
+    .card p{
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .line{
+        width:50px;
+        height:3px;
+    }
+
+}
 
 /*==========================
 PRODUCTS SECTION
